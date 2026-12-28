@@ -1,4 +1,4 @@
-const CACHE='posterpreflight-v1';
+const CACHE='posterpreflight-v1.1';
 const ASSETS=['/','/index.html','/styles.css','/app.mjs','/core.mjs','/manifest.webmanifest','/icons/logo.svg','/icons/icon-192.png','/icons/icon-512.png','/sample.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));

@@ -4,17 +4,17 @@
 
 # PosterPreflight
 
-**Good design. Better handoff.**
+**Proof the file. Then publish.**
 
 An offline-first, privacy-focused image publishing QA workspace. Inspect the real exported file, preview target framing, and leave a clear human review trail before a graphic goes live.
 
 **[Open the live app →](https://posterpreflight.vercel.app/)**
 
-[![Node.js ≥20](https://img.shields.io/badge/Node.js-%E2%89%A520-305c41)](#getting-started) [![Browser-only](https://img.shields.io/badge/privacy-browser--only-305c41)](#privacy-and-security) [![Tests](https://img.shields.io/badge/unit%20tests-12%20passing-305c41)](#verification)
+[![Node.js ≥20](https://img.shields.io/badge/Node.js-%E2%89%A520-b53815)](#getting-started) [![Browser-only](https://img.shields.io/badge/privacy-browser--only-b53815)](#privacy-and-security) [![Tests](https://img.shields.io/badge/unit%20tests-12%20passing-b53815)](#verification)
 
 </div>
 
-![Actual desktop review with the synthetic sample](docs/preview-review.png)
+![Actual desktop review with the synthetic sample](docs/preview-v1.1/review.png)
 
 ## The problem
 
@@ -36,9 +36,11 @@ Built for campus organizers, event teams, and freelance designers who need to de
 
 | Initial desktop view | Full mobile workflow |
 | --- | --- |
-| ![Desktop landing workspace](docs/preview-desktop.png) | <img src="docs/preview-mobile.png" width="300" alt="Actual mobile workflow, including preview, checks, and export"> |
+| ![Desktop landing workspace](docs/preview-v1.1/desktop.png) | <img src="docs/preview-v1.1/mobile.png" width="300" alt="Actual mobile workflow, including preview, checks, and export"> |
 
 Screenshots were captured from the running built app, not generated mockups. The sample poster is fictional.
+
+**v1.1 visual refresh:** Charcoal production desk, orange annotation accents, sharp review panels, a compressed editorial entry view, and a purpose-made synthetic calibration poster. All technical and manual checks remain intact. [Original v1.0 desktop](docs/preview-desktop.png), [review](docs/preview-review.png), and [mobile](docs/preview-mobile.png) screenshots are retained as release history.
 
 ## Getting started
 
