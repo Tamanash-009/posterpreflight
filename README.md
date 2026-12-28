@@ -8,6 +8,8 @@
 
 An offline-first, privacy-focused image publishing QA workspace. Inspect the real exported file, preview target framing, and leave a clear human review trail before a graphic goes live.
 
+**[Open the live app →](https://posterpreflight.vercel.app/)**
+
 [![Node.js ≥20](https://img.shields.io/badge/Node.js-%E2%89%A520-305c41)](#getting-started) [![Browser-only](https://img.shields.io/badge/privacy-browser--only-305c41)](#privacy-and-security) [![Tests](https://img.shields.io/badge/unit%20tests-12%20passing-305c41)](#verification)
 
 </div>
