@@ -44,6 +44,8 @@ Built for campus organizers, event teams, and freelance designers who need to de
 
 Screenshots were captured from the running built app, not generated mockups. The sample poster is fictional.
 
+**v1.1.1 accessibility patch:** The 13px review icon is darkened to #80501f on #f6eadd (5.75:1, previously 4.33:1). The service worker reads only its current versioned cache so returning offline users do not keep the older palette; existing caches are not deleted.
+
 **v1.1 visual refresh:** Charcoal production desk, orange annotation accents, sharp review panels, a compressed editorial entry view, and a purpose-made synthetic calibration poster. All technical and manual checks remain intact. [Original v1.0 desktop](docs/preview-desktop.png), [review](docs/preview-review.png), and [mobile](docs/preview-mobile.png) screenshots are retained as release history.
 
 ## Getting started
@@ -117,6 +119,7 @@ Unlike [Canva Resize](https://www.canva.com/en_in/help/resize/) and [Adobe Expre
 | Responsive | 360, 375, 390 and 768 CSS px with no horizontal overflow; mobile menu and Escape tested |
 | Offline | Headless Chromium cached-shell reload and sample analysis passed with network offline |
 | Browser errors | No uncaught page errors during verified sequence |
+| v1.1.1 contrast and upgrade regression | 59 focused Chromium assertions: actual JPEG analysis; status icon/label/chip colors on desktop, 390px and offline reload; prior-cache isolation; import/export and reset |
 
 Run the source-level checks with `npm test` and `npm run build`. Browser regression script is `scripts/browser-smoke.mjs`. For local E2E, install Puppeteer Core into a separate environment (or install with `npm install --no-save puppeteer-core`) and provide a working Chromium executable.
 
@@ -126,6 +129,15 @@ CHROMIUM_PATH=/path/to/chromium node scripts/browser-smoke.mjs
 ```
 
 The browser run starts its own local server, performs real uploads and downloads, captures screenshots and exercises offline mode. No physical-device installation or third-party platform upload was independently tested.
+
+For the focused contrast/PWA upgrade regression (with Python Playwright installed separately):
+
+```bash
+npm run build
+CHROMIUM_PATH=/path/to/chromium python scripts/browser-contrast-regression.py
+```
+
+The contrast test measures the rendered status colors; it does not certify application-wide WCAG compliance.
 
 ## Limits
 
