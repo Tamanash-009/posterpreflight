@@ -1,26 +1,30 @@
-<div align="center">
-
-<img src="public/icons/logo.svg" width="72" height="72" alt="PosterPreflight logo">
-
 # PosterPreflight
 
-**Proof the file. Then publish.**
+<img src="public/icons/logo.svg" width="72" alt="PosterPreflight logo">
 
-An offline-first, privacy-focused image publishing QA workspace. Inspect the real exported file, preview target framing, and leave a clear human review trail before a graphic goes live.
+**Proof the file. Then publish.** A private browser-based publishing preflight that checks the *actual exported image* before it goes live, with a visual crop preview and human review checklist.
 
-**[Open the live app →](https://posterpreflight.vercel.app/)**
+**[Open the live app](https://posterpreflight.vercel.app/)**
 
-[![Node.js ≥20](https://img.shields.io/badge/Node.js-%E2%89%A520-b53815)](#getting-started) [![Browser-only](https://img.shields.io/badge/privacy-browser--only-b53815)](#privacy-and-security) [![Tests](https://img.shields.io/badge/unit%20tests-12%20passing-b53815)](#verification)
-
-</div>
+## App preview
 
 ![Actual desktop review with the synthetic sample](docs/preview-v1.1/review.png)
+
+*Actual running application, using a fictional poster.*
 
 ## The problem
 
 A polished composition can still ship at the wrong dimensions, compress poorly, lose information in a crop, or miss an updated event date. Canva and Adobe Express are excellent authoring and resizing tools, while PosterPreflight provides a **separate handoff check** for the already-exported static image. It does not redesign or resize the original file.
 
 Built for campus organizers, event teams, and freelance designers who need to describe what was measured and what a human checked. It is framework-free, with no account, backend, key, or third-party service at runtime.
+
+## Who it is for
+
+- Campus club and event teams checking deadline, venue, logo and framing details before posting.
+- Freelance graphic designers handing an exported asset to a client or reviewer.
+- Social media coordinators comparing static artwork with several publishing targets.
+
+**Typical use:** upload the exported event poster, choose the intended target, review the measured dimensions, size and simulated crop, complete the human checks, then download a review record. It is a final checkpoint, not another design editor.
 
 ## What it does
 
